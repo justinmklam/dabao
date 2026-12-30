@@ -53,6 +53,10 @@ See [here](./cad) for CAD files, and printing instructions [here](./docs/build-g
 
 See [Build Guide](./docs/build-guide.md) for instructions on how to build one for yourself!
 
+If the halves communicate in only one mode, check the solder jumpers for that connector on the [reversible PCB](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fjustinmklam%2Fdabao%2Fblob%2Fmain%2Fpcb%2Fdabao%2Fdabao.kicad_pcb&view=pcb).
+The [schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fjustinmklam%2Fdabao%2Fblob%2Fmain%2Fpcb%2Fdabao%2Fdabao.kicad_sch&view=schematic) groups the USB-C connection (J2) on JP1–JP4 and the magnetic connection (J4) on JP5–JP8.
+For USB-C, the left half uses JP1/JP2 and the right uses JP3/JP4. For the magnetic connector, the corresponding pairs are JP5/JP6 and JP7/JP8.
+
 ## Firmware
 
 See [zmk-config](https://github.com/justinmklam/zmk-config).
