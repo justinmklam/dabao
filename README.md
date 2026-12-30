@@ -53,6 +53,8 @@ See [here](./cad) for CAD files, and printing instructions [here](./docs/build-g
 
 See [Build Guide](./docs/build-guide.md) for instructions on how to build one for yourself!
 
+ECAD Forge · [dabao schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fjustinmklam%2Fdabao%2Fblob%2Fmain%2Fpcb%2Fdabao%2Fdabao.kicad_sch&view=schematic) · [Reversible PCB layout](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2Fjustinmklam%2Fdabao%2Fblob%2Fmain%2Fpcb%2Fdabao%2Fdabao.kicad_pcb&view=pcb)
+
 ## Firmware
 
 See [zmk-config](https://github.com/justinmklam/zmk-config).
